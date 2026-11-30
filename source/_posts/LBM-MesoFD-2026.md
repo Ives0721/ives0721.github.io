@@ -6,8 +6,6 @@ categories:
 - [格子Boltzmann方法]
 katex: true
 ---
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.17.0/contrib/copy-tex.min.js"></script>
-
 
 最近看到了 Shi et al. [1] 的新文章很有意思: MesoFD 格式 —— 从平衡态就能去构建各种偏微分方程的有限差分LBM格式 (并包括其对应的源项和平衡态). 
 

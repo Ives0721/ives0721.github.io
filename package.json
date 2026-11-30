@@ -28,8 +28,11 @@
     "hexo-server": "^3.0.0",
     "hexo-theme-landscape": "^1.0.0",
     "hexo-theme-next": "^8.21.0",
-    "katex": "^0.19.1",
+    "katex": "0.19.1",
     "mathjax": "^3.2.2",
     "stylus": "^0.63.0"
+  },
+  "overrides": {
+    "katex": "0.19.1"
   }
 }

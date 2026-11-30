@@ -570,7 +570,7 @@ math:
   katex:
     enable: true
     # See: https://github.com/KaTeX/KaTeX/tree/master/contrib/copy-tex
-    copy_tex: false
+    copy_tex: true
 
 
 # ---------------------------------------------------------------
@@ -918,6 +918,10 @@ vendors:
   # custom_cdn_url: https://cdn.jsdelivr.net/npm/${npm_name}@${version}/${minified}
   # custom_cdn_url: https://cdnjs.cloudflare.com/ajax/libs/${cdnjs_name}/${version}/${cdnjs_file}
   custom_cdn_url:
+  # KaTeX CSS/JS must be the same version as the server-side renderer
+  # (see the `katex` version and `overrides` in package.json).
+  katex: https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/katex.min.css
+  copy_tex_js: https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/contrib/copy-tex.min.js
 
 # Assets
 # Accelerate delivery of static files using a CDN
