@@ -107,8 +107,8 @@ $$
 
 
 > 在实际操作中，对于
-$$\int_{0}^{1} W(\boldsymbol{r} - \boldsymbol{r}_{i}(t) + s \boldsymbol{l}_{ij}) \mathrm{d}s$$
-我选择使用**复化 Simpson 积分**计算其数值，以简化操作。  
+> $$\int_{0}^{1} W(\boldsymbol{r} - \boldsymbol{r}_{i}(t) + s \boldsymbol{l}_{ij}) \mathrm{d}s$$
+> 我选择使用**复化 Simpson 积分**计算其数值，以简化操作。  
 
 
 
