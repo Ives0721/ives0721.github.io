@@ -110,21 +110,21 @@ deploy:
 # Math render
 ## https://github.com/theme-kaze/hexo-theme-kaze/issues/24
 # config of hexo-renderer-markdown-it
-markdown_it_plus:
-  highlight: true
-  html: true
-  xhtmlOut: true
-  breaks: true
-  langPrefix:
-  linkify: true
-  typographer:
-  quotes: “”‘’
-  # plugins:
-  #     - plugin:
-  #         name: "@iktakahiro/markdown-it-katex"
-  #         enable: false
-  #         options:
-  #           strict: error
+# markdown_it_plus:
+#   highlight: true
+#   html: true
+#   xhtmlOut: true
+#   breaks: true
+#   langPrefix:
+#   linkify: true
+#   typographer:
+#   quotes: “”‘’
+#   plugins:
+#       - plugin:
+#           name: "@iktakahiro/markdown-it-katex"
+#           enable: false
+#           options:
+#             strict: error
 
 giscus:
   enable: true

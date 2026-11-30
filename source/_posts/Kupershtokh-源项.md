@@ -4,10 +4,8 @@ date: 2024-09-07 21:38:05
 tags: [格子Boltzmann方法]
 categories:
 - [格子Boltzmann方法, 源项]
+katex: true
 ---
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha512-LQNxIMR5rXv7o+b1l8+N1EZMfhG7iFZ9HhnbJkTp4zjNr5Wvst75AqUeFDxeRUa7l5vEDyUiAip//r+EFLLCyA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/copy-tex.min.js" integrity="sha512-cQxSkTM4RvFAjdBeBDkrllhYfERwZWjM/oijKfPsmhR0JI2U3fXSlbUaJp5SlgBh/FzYmMyWudRTXLnNj3MbEA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <!--Katex style sheet for mobile-->
 <style type="text/css">
 @media only screen and (max-width: 600px) {
@@ -191,23 +189,28 @@ $$
 ### 源项的各阶速度矩
 
 根据 LBM 格子张量对称性，有前 5 阶表达式：
+
 $$
+\begin{aligned}
 \sum_{\alpha} w_{\alpha} = 1 ,\quad
 \sum_{\alpha} w_{\alpha} e_{\alpha i} = 0 ,\\
 \sum_{\alpha} w_{\alpha} e_{\alpha i} e_{\alpha j} = c_s^2 \delta_{ij} ,\quad
 \sum_{\alpha} w_{\alpha} e_{\alpha i} e_{\alpha j} e_{\alpha k} = 0 \\
 \sum_{\alpha} w_{\alpha} e_{\alpha i} e_{\alpha j} e_{\alpha k} e_{\alpha l} = c_s^4 (\delta_{ij} \delta_{kl} + \delta_{ik} \delta_{jl} + \delta_{il} \delta_{kj}) \\
 \sum_{\alpha} w_{\alpha} e_{\alpha i} e_{\alpha j} e_{\alpha k} e_{\alpha l} e_{\alpha m} = 0
+\end{aligned}
 $$
 
 其中 $e_{\alpha i}$ 表示 **D 维向量** $\bold{e}_{\alpha}$ 的第 $i$ 个分量， $w_\alpha$ 为 $\bold{e}_{\alpha}$ 的权重系数。 $\delta_{ij}$ 为克罗内克符号。
 
 所以，对于 EDM 格式的源项 $F_{\alpha,\mathrm{EDM}}$ ，其各阶速度矩为：
 $$
+\begin{aligned}
 \sum_{\alpha} F_{\alpha,\mathrm{EDM}} = 0 ,\quad
 \sum_{\alpha} \bold{e}_\alpha F_{\alpha,\mathrm{EDM}} = \bold{F} ,\quad\\
 \sum_{\alpha} \bold{e}_\alpha \bold{e}_\alpha F_{\alpha,\mathrm{EDM}} = \delta_t \left( (\bold{u}^* \bold{F} + \bold{F}\bold{u}^*) + \delta_t \frac{\bold{FF}}{\rho} \right)
 \tag{9}
+\end{aligned}
 $$
 
 技术细节可见附录（A）。
@@ -263,8 +266,10 @@ $$
 
 （2）同理，对式(10-3)和式(10-4)计算**一阶矩**，得：
 $$
+\begin{aligned}
 \frac{\partial \rho \bold{u}^*}{\partial t_1} + \nabla_1 \cdot (\rho \bold{u}^* \bold{u}^*) = -\nabla_1 p + \bold{F}_1 \\
 \frac{\partial \rho \bold{u}^*}{\partial t_2} + \nabla_1 \cdot \left[\left(1 - \frac{1}{2 \tau}\right) \sum_{\alpha} \bold{e}_\alpha \bold{e}_\alpha f_{\alpha}^{(1)} \right] + \frac{\delta_t}{2} \frac{\partial \bold{F}_1}{\partial t_1} + \frac{1}{2} \nabla_1 \cdot \left( \sum_{\alpha} \bold{e}_\alpha \bold{e}_\alpha F_{1 \alpha} \right) = 0
+\end{aligned}
 $$
 
 其中 $p = \rho c_s^2$ 。
