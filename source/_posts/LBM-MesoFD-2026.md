@@ -1,9 +1,9 @@
 ---
 title: 【笔记】MesoFD - 基于平衡态的有限差分LBM
 date: 2026-11-04 21:54:27
-tags: [格子Boltzmann方法]
+tags: [格子Boltzmann方法, LBM碰撞模型]
 categories:
-- [格子Boltzmann方法]
+- [格子Boltzmann方法, LBM碰撞模型]
 katex: true
 ---
 

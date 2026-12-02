@@ -2,9 +2,9 @@
 title: 【笔记】Single MRT-featured LBM
 date: 2026-08-07 09:38:10
 tags:
-  - 格子Boltzmann方法
+  - [格子Boltzmann方法, LBM碰撞模型]
 categories:
-  - 格子Boltzmann方法
+  - [格子Boltzmann方法, LBM碰撞模型]
 katex: true
 ---
 

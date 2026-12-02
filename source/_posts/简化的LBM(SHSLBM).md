@@ -1,9 +1,9 @@
 ﻿---
 title: "Literature Review: 简化的格子 Boltzmann 方法"
 date: 2024-05-02 10:30:33
-tags: [格子Boltzmann方法]
+tags: [格子Boltzmann方法, LBM碰撞模型]
 categories:
-- [格子Boltzmann方法]
+- [格子Boltzmann方法, LBM碰撞模型]
 ---
 <!--Katex style sheet for mobile-->
 <style type="text/css">

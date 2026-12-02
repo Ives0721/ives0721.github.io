@@ -1,9 +1,9 @@
 ---
 title: "【笔记】双松弛时间格子 Boltzmann 方法"
 date: 2026-07-14 17:28:40
-tags: [格子Boltzmann方法]
+tags: [格子Boltzmann方法, LBM碰撞模型]
 categories:
-- [格子Boltzmann方法]
+- [格子Boltzmann方法, LBM碰撞模型]
 katex: true
 ---
 <!--Katex style sheet for mobile-->
