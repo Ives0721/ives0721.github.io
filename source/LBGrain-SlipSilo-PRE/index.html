@@ -33,7 +33,11 @@
 
 
 <div id="AuthorList">
-    Yunjin Huang (黄云进),<sup>1</sup> Gengchao Yang (杨耿超),<sup>1,[*](#authorMail)</sup> Lu Jing (景路),<sup>2</sup> and Qinghe Yao (姚清河)<sup>1</sup>
+    Yunjin Huang (黄云进),<sup>1</sup>
+    Gengchao Yang (杨耿超),<sup>1,[*](#authorMail)</sup>
+    Lu Jing (景路),<sup>2</sup>
+    and
+    Qinghe Yao (姚清河)<sup>1</sup>
     <br>
 	<ol class="affiliation">
 		<li>School of Aeronautics and Astronautics, Sun Yat-sen University, Guangzhou 510275, China</li>
@@ -58,7 +62,45 @@ These findings provide fundamental physical insights into the Navier slip effect
 [<b>DOI:</b> 10.1103/kxvj-448k](https://doi.org/10.1103/kxvj-448k) <br>
 
 <b>Accetped:</b> 17 Nov, 2026 |
-<b>Published:</b> 4 Dec, 2026 <br>
+<b>Published:</b> 4 Dec, 2026 | 
+<button id="openCiteBtn">Cite this article</button>
+<!-- popup dialog -->
+<dialog id="citeDialog" style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+    <button id="closeCiteBtn" style="justify-content: flex-end; background-color: white;">❌</button> <!-- close button -->
+    <pre>
+@article{PhysRevE-kxvj-448k,
+  title = {Role of boundary slip in silo discharge: Insights from lattice {{Boltzmann}} modeling of dense granular flows},
+  author = {Huang, Yunjin and Yang, Gengchao and Jing, Lu and Yao, Qinghe},
+  journal = {Phys. Rev. E},
+  volume = {114},
+  issue = {6},
+  pages = {065406},
+  numpages = {18},
+  year = {2026},
+  month = {Dec},
+  publisher = {American Physical Society},
+  doi = {10.1103/kxvj-448k},
+  url = {https://link.aps.org/doi/10.1103/kxvj-448k}
+}
+    </pre>
+</dialog>
+<script>
+    const dialog = document.getElementById('citeDialog');
+    const openBtn = document.getElementById('openCiteBtn');
+    const closeBtn = document.getElementById('closeCiteBtn');
+
+    /* Open popup
+     * Use showModal instead of show to enable modal behavior (background mask)
+     */
+    openBtn.addEventListener('click', () => {dialog.showModal();});
+
+    // Close popup
+    closeBtn.addEventListener('click', () => {dialog.close();});
+    
+    // Click on the mask layer to close (optional enhancement experience)
+    dialog.addEventListener('click', (event) => {if (event.target === dialog) {dialog.close();}});
+</script>
+<br>
 </p>
 
 <p id="authorMail"> * yanggch8@mail.sysu.edu.cn</p>
