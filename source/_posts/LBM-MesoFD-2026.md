@@ -16,6 +16,7 @@ katex: true
 > [1] Shi B, Du R, Chai Z. **Equilibrium-distribution-function-based mesoscopic finite-difference methods for partial differential equations: modeling and analysis**. Physical Review E, 2026, 113(4)：045305. DOI:10.1103/61zg-dmhh. [Also available at [arXiv:2505.17057](https://arxiv.org/abs/2505.17057)]  
 > [2] Xinmeng Chen, Zhenhua Chai, Jinlong Shang, Baochang Shi. **Multiple-relaxation-time finite-difference lattice Boltzmann model for the nonlinear convection-diffusion equation**. Physical Review E, 2021, 104:035308. DOI:10.1103/physreve.104.035308
 
+<!--more-->
 
 # 基本构型
 
@@ -64,7 +65,7 @@ $$
 
 $$
 \begin{aligned}
-    f_j (\boldsymbol{x}, t) =& \sum_{k,q} a_{kq} [1 + (\Delta_{j,k}^{(2)} + \Delta_{j,k}^{(1)})/2] f_j^{eq}(\boldsymbol{x}, t+q\delta_t) + \\&
+    f_j (\boldsymbol{x}, t) =& \sum_{k,q} a_{kq} [1 + (\Delta_{j,k}^{(2)} + \Delta_{j,k}^{(1)})/2] f_j^{eq}(\boldsymbol{x}, t+q\delta_t) + \\ &
     \delta_t \sum_{k,q} b_{kq} [1 + (\Delta_{j,k}^{(2)} + \Delta_{j,k}^{(1)})/2] F_j (\boldsymbol{x}, t+q\delta_t) 
 \end{aligned}
 $$
@@ -140,9 +141,9 @@ $$
 $$
 \begin{aligned}
 f_j (\boldsymbol{x},t) =& \underbrace{A_{00} f_j^{eq} + \delta_t B_{00} F_j}_{l=0}  
-\\& + \underbrace{\delta_t (A_{10} \partial_t + A_{11} \nabla \cdot \boldsymbol{c}_j) f_j^{eq} + \delta_t^2 (B_{10} \partial_t + B_{11} \nabla \cdot \boldsymbol{c}_j) F_j}_{l=1}  
-\\& +\underbrace{\delta_t^2 [A_{20} \partial_t^2 + A_{21} \partial_t \, (\nabla \cdot \boldsymbol{c}_j) + A_{22} (\nabla \cdot \boldsymbol{c}_j)^2] f_j^{eq} }_{l=2 \,(f^{eq} \text{ part})} 
-\\& + O(\delta_t^3)
+\\ & + \underbrace{\delta_t (A_{10} \partial_t + A_{11} \nabla \cdot \boldsymbol{c}_j) f_j^{eq} + \delta_t^2 (B_{10} \partial_t + B_{11} \nabla \cdot \boldsymbol{c}_j) F_j}_{l=1}  
+\\ & +\underbrace{\delta_t^2 [A_{20} \partial_t^2 + A_{21} \partial_t \, (\nabla \cdot \boldsymbol{c}_j) + A_{22} (\nabla \cdot \boldsymbol{c}_j)^2] f_j^{eq} }_{l=2 \,(f^{eq} \text{ part})} 
+\\ & + O(\delta_t^3)
 \end{aligned}
 $$
 
@@ -415,7 +416,7 @@ $$
     M_2 &= \rho \bold{u} \bold{u} + p \bold{I} , \\
     M_3 &= c_s^2 \rho \bold{u} \bold{I} + M_{30} , \\
     M_{2F} &= \frac{-1}{\bar{B}_{11}} [(\bar{A}_{21} - \bar{A}_{20}) \partial_{t} M_2 + \bar{A}_{22} ( \nabla \cdot M_{30} +
-    \\&\quad (\nabla \cdot \rho \bold{u} \bold{I} + \bold{u} \nabla\rho + (\bold{u} \nabla\rho)^{T}) c_s^2 \, )] \\
+    \\ &\quad (\nabla \cdot \rho \bold{u} \bold{I} + \bold{u} \nabla\rho + (\bold{u} \nabla\rho)^{T}) c_s^2 \, )] \\
 \end{aligned}
 $$
 

@@ -151,3 +151,11 @@ giscus:
 image_caption:
   enable: true #false to disable
   # class_name: #if you wanna customize the style for the caption,you can assign a class name, default is 'image-caption'
+
+marked:
+  prependRoot: true
+  postAsset: true
+
+auto_excerpt:
+  enable: true
+  # length: 300

@@ -27,6 +27,8 @@ katex: true
 
 双松弛时间（Two-relaxation-time）格子 Boltzmann 方法是多松弛时间（Multi-Relaxation-Time）LBM 的一种特殊形式。它仅具有两个松弛时间，分为对称和非对称两部分，同时保持了与 LBGK 模型一致的简单算法和计算效率。
 
+<!--more-->
+
 # Concepts
 
 ## 基本方程
