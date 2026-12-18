@@ -33,6 +33,7 @@ katex: true
 - (i) $f(0) \geq 1$；  
 - (ii) $f(x)$ 在区间 $(0, +\infty)$ 上单调递增。  
 
+<!--more-->
 
 # 求解
 

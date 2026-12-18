@@ -22,6 +22,7 @@ categories:
 > 这里所说的 “简化的格子 Boltzmann 方法” 其实是 ***Simplified and Highly Stable Lattice Boltzmann Method (SHSLBM)***([^c_1], [^2], [^3], [^4])。该方法的特色是仅使用平衡态分布函数、宏观密度、宏观速度进行 LBM 计算，并保证无条件稳定。  
 > **下面的内容只是我对相关文献进行简单阅读后的部分整理**
 
+<!--more-->
 
 ## 单松弛格子 Boltzmann 方法
 

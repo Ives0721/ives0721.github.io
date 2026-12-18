@@ -25,7 +25,7 @@ katex: true
 
 本想搜索这篇文章的PDF进行阅读，但最后只找到[一个网站](https://www.elibrary.ru/item.asp?id=28981868)介绍了部分信息。这份粗略笔记的内容，都是基于其他文献[^Kupershtokh2009][^Li2016][^Li_PRE_2016]中对该方法的介绍而整理的。
 
-
+<!--more-->
 
 # 介绍
 
