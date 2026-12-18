@@ -33,6 +33,7 @@ categories:
 1. Guo, Z., Xu, K. & Wang, R. Discrete unified gas kinetic scheme for all Knudsen number flows: Low-speed isothermal case. _Phys. Rev. E_ 88, 033305 (2013).
 2. Guo, Z. & Xu, K. Progress of discrete unified gas-kinetic scheme for multiscale flows. _Adv. Aerodyn._ 3, 6 (2021).
 3. 张创 & 郭照立. 离散统一气体动理学格式及其多尺度导热应用. 物理学报. 74, 174702 (2025).
+4. Guo, W. & Hou, G. Novel schemes of No-slip boundary conditions for the discrete unified gas kinetic scheme based on the moment constraints. Entropy 25, 780 (2023).
 
 <!--more-->
 
