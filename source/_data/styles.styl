@@ -1,0 +1,48 @@
+// ============================================================
+// KaTeX 长公式 + \tag 在窄屏(移动端)下的排版修复
+// ------------------------------------------------------------
+// 成因: KaTeX 默认把 .katex-html 渲染成与正文列等宽的块级元素,
+//       \tag 生成 .katex-tag { position: absolute; right: 0 } 贴在该块右边缘;
+//       公式比正文列宽时, 公式内容(white-space: nowrap)会向右溢出,
+//       标签却仍停在列右边界上, 于是出现 "标签钉在视口列边缘 + 与公式互相遮挡".
+// 修复: 公式容器允许横向滚动; .katex-html 宽度收缩为公式实际宽度,
+//       使标签的 right: 0 指向公式内容的最右端, 并在有标签时预留标签宽度.
+// ============================================================
+
+:root {
+  --katex-tag-padding: 3.0em;
+}
+
+html .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2em 0;
+  scrollbar-width: thin;
+}
+
+html .katex-display::-webkit-scrollbar {
+  height: 4px;
+}
+
+html .katex-display::-webkit-scrollbar-thumb {
+  background: rgba(127, 127, 127, 0.45);
+  border-radius: 2px;
+}
+
+html .katex-display::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+// 宽度收缩到公式实际宽度; min-width 保证短公式仍占满整行并居中 (与默认表现一致)
+html .katex-display > .katex > .katex-html {
+  width: max-content;
+  min-width: 100%;
+}
+
+// 存在 \tag 时在右侧预留标签宽度, 标签落在预留区内, 不会压住公式末尾
+html .katex-display > .katex > .katex-html:has(> .katex-tag),
+html .katex-display > .katex > .katex-html:has(> .tag) {
+  box-sizing: content-box;
+  min-width: calc(100% - var(--katex-tag-padding));
+  padding-right: var(--katex-tag-padding);
+}
