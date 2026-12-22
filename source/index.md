@@ -83,6 +83,14 @@ items:
     links:
       DOI: https://doi.org/10.1051/epjconf/202534009012
       PDF: https://www.epj-conferences.org/articles/epjconf/pdf/2025/25/epjconf_PnG2025_09012.pdf
+  - title: "Frictional boundary condition for lattice Boltzmann modelling of dense granular flows"
+    url: https://doi.org/10.1017/jfm.2023.782
+    authors: [G.C. Yang, Y.J. Huang, Y. Lu, C.Y. Kwok, Y.D. Sobral, Q.H. Yao]
+    journal: Journal of Fluid Mechanics
+    detail: Vol 973, Pages A21 · 2023
+    links:
+      DOI: https://doi.org/10.1017/jfm.2023.782
+      WEB: https://www.researchgate.net/publication/374759760_Frictional_boundary_condition_for_lattice_Boltzmann_modelling_of_dense_granular_flows
 {% endhome_pubs %}
 
 {% home_socials %}
