@@ -73,7 +73,7 @@ items:
     detail: Vol 283 (Issue 9), Pages 5777-5789 · 2026
     links:
       DOI: https://doi.org/10.1007/s00405-026-10361-2
-      PDF: https://link.springer.com/content/pdf/10.1007/s00405-026-10361-2.pdf
+      ShareIt: https://rdcu.be/fniot
   - flag: Conference
     title: "LBGrain: An efficient multiscale lattice Boltzmann model for granular flows"
     url: https://doi.org/10.1051/epjconf/202534009012
