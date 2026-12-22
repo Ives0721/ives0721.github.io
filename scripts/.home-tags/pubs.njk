@@ -1,0 +1,40 @@
+<header class="home-sec-head">
+  <div class="home-sec-heading">
+    <p class="home-eyebrow" id="home-publications-title"><span class="home-eyebrow-no">{{ no }}</span><span>{{ en }}</span><span class="home-eyebrow-cn">{{ cn }}</span></p>
+  </div>
+  <div class="home-sec-aside"><span class="home-sec-meta">Last updated · {{ updated }}</span></div>
+</header>
+
+<div class="home-pub-wrap" id="{{ id | default('publications') }}">
+<table class="home-pub-table">
+<caption class="home-sr-only">Publications</caption>
+<colgroup><col><col><col><col></colgroup>
+<thead class="home-pub-thead">
+  <tr><th scope="col">Title</th><th scope="col">Authors</th><th scope="col">Info</th><th scope="col">Links</th></tr>
+</thead>
+<tbody class="home-pub-tbody">
+<tr>
+<td colspan="4">
+  <ul class="home-pub-list">
+    {% for item in items %}
+    <li class="home-pub-item">
+      <div class="home-pub-field home-pub-field-title">
+        {% if item.flag %}<span class="home-pub-flag">{{ item.flag }}</span>{% endif %}
+        <p class="home-pub-title"><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a></p>
+      </div>
+      <div class="home-pub-field home-pub-authors" data-label="Authors">{% for author in item.authors %}{% if author in me %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+      <div class="home-pub-field home-pub-info" data-label="Info">
+        <span class="home-pub-journal">{{ item.journal }}</span>
+        {% if item.detail %}<span class="home-pub-detail">{{ item.detail }}</span>{% endif %}
+      </div>
+      <div class="home-pub-field home-pub-links" data-label="Links">
+        {% for label, href in item.links %}<a class="home-pub-link" href="{{ href }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>{% endfor %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>

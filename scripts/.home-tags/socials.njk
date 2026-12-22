@@ -1,0 +1,14 @@
+<br>
+<div class="home-socials">
+  {% for item in items %}
+  <a class="home-social" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+    <span class="home-social-icon" aria-hidden="true">{% include "icons/" + item.icon + ".njk" %}</span>
+    <span class="home-social-text">
+      <span class="home-social-label">{{ item.label }}</span>
+      <span class="home-social-handle">{{ item.handle }}</span>
+      {% if item.desc %}<span class="home-social-desc">{{ item.desc }}</span>{% endif %}
+    </span>
+    <span class="home-social-arrow" aria-hidden="true">{% include "icons/arrow-up-right.njk" %}</span>
+  </a>
+  {% endfor %}
+</div>

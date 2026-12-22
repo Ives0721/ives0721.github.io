@@ -1,0 +1,21 @@
+<header class="home-sec-head">
+  <div class="home-sec-heading">
+    <p class="home-eyebrow" id="home-recent-title"><span class="home-eyebrow-no">{{ no }}</span><span>{{ en }}</span><span class="home-eyebrow-cn">{{ cn }}</span></p>
+  </div>
+  <div class="home-sec-aside"><span class="home-sec-meta">Last updated · {{ updated }}</span></div>
+</header>
+
+<div class="home-posts">
+  {% for item in items %}
+  <article class="home-post-card">
+    <div class="home-post-top">
+      <span class="home-post-date">{{ item.date }}</span>
+      <span class="home-post-tag">{{ item.tag }}</span>
+    </div>
+    <h3 class="home-post-title"><a class="home-post-link" href="{{ item.url }}">{{ item.title }}</a></h3>
+    <p class="home-post-excerpt">{{ item.excerpt | trim }}</p>
+    <span class="home-post-cta" aria-hidden="true">阅读全文{% include "icons/arrow-right.njk" %}</span>
+  </article>
+  {% endfor %}
+</div>
+<br>

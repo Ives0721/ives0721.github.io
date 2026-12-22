@@ -1,0 +1,38 @@
+<aside class="home-profile" aria-label="个人资料卡">
+    <div class="home-profile-banner" aria-hidden="true">
+      <svg class="home-lattice" viewBox="0 0 420 190" preserveAspectRatio="xMidYMid slice" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M210 95 105 45M210 95 315 45M210 95 105 145M210 95 315 145M210 95 210 40M210 95 210 150M210 95 95 95M210 95 325 95"/>
+          <path d="M105 45 315 45 315 145 105 145Z" opacity=".35"/>
+          <circle cx="210" cy="95" r="70" stroke-dasharray="3 7" opacity=".45"/>
+          <circle cx="210" cy="95" r="105" stroke-dasharray="2 9" opacity=".25"/>
+        </g>
+        <g fill="currentColor">
+          <circle class="home-lattice-center" cx="210" cy="95" r="5"/>
+          <circle cx="105" cy="45" r="3.2"/><circle cx="315" cy="45" r="3.2"/><circle cx="105" cy="145" r="3.2"/><circle cx="315" cy="145" r="3.2"/>
+          <circle cx="210" cy="40" r="3.2"/><circle cx="210" cy="150" r="3.2"/><circle cx="95" cy="95" r="3.2"/><circle cx="325" cy="95" r="3.2"/>
+        </g>
+        <g fill="currentColor" opacity=".55">
+          <circle cx="55" cy="35" r="1.5"/><circle cx="365" cy="160" r="1.5"/><circle cx="35" cy="160" r="1.2"/><circle cx="385" cy="30" r="1.2"/><circle cx="260" cy="20" r="1.2"/><circle cx="150" cy="170" r="1.2"/>
+        </g>
+      </svg>
+      <span class="home-profile-badge">{{ profile.badge | default("PERSONAL PAGE") }}</span>
+    </div>
+    <div class="home-profile-body">
+      <div class="home-profile-head">
+        <div class="home-avatar-wrap">
+          <img class="home-avatar" src="{{ profile.avatar }}" alt="头像" width="460" height="460" loading="eager" decoding="async">
+        </div>
+        <div class="home-ident">
+          <p class="home-profile-name">{{ profile.name }}</p>
+        </div>
+      </div>
+      {% if profile.role %}<p class="home-profile-role">{{ profile.role }}</p>{% endif %}
+      {% if profile.chips %}<ul class="home-chips" aria-label="研究兴趣">{% for chip in profile.chips %}<li class="home-chip">{{ chip }}</li>{% endfor %}</ul>{% endif %}
+      {% if profile.status %}<blockquote class="home-motto"><p>{{ profile.status | trim }}</p><cite>{{ profile.status_cite | default("My Status") }}</cite></blockquote>{% endif %}
+      <p class="home-affil">
+        {% include "icons/location.njk" %}
+        <span>{% for line in profile.affil %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</span>
+      </p>
+    </div>
+  </aside>
